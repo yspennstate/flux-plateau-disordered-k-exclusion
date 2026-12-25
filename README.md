@@ -1,5 +1,7 @@
 # A flux plateau for site-disordered finite-capacity exclusion
 
+Zenodo: [doi:10.5281/zenodo.24199731](https://doi.org/10.5281/zenodo.24199731) (all versions).
+
 Yitzchak Shmalo, The Hebrew University of Jerusalem.
 
 Totally asymmetric exclusion on the integer lattice with capacity K at each
