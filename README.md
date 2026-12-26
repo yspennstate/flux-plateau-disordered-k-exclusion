@@ -21,5 +21,5 @@ is Theorem 1 of A. Sly, arXiv:1609.06589; Bahadoran and Bodineau (Electron.
 J. Probab. 23 (2018), paper 44) treat dilute disorder and note that their
 approach extends to K-exclusion.
 
-- `main.pdf` - the paper (11 pages)
+- [`main.pdf`](main.pdf) - the paper (11 pages)
 - `main.tex` - LaTeX source (amsart)
